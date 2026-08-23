@@ -5,8 +5,8 @@
 
 ## Sobre as atividades
 
-Conforme orientado, cerca de três sistemasforamcriados para praticar conceitos iniciais de programação orientada a objeto, como:
-- CLasses
+Conforme orientado, cerca de três sistemas foram criados para praticar conceitos iniciais de Programação Orientada a Objeto, como:
+- Classes
 - Objetos
 - Memória
 - Métodos
